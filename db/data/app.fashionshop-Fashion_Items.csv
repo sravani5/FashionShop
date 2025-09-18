@@ -1,0 +1,4 @@
+id;fashionType_id;itemname;brand;size;material;price;CURRENCY_CODE;isAvailable
+770e8400-e29b-41d4-a716-446655440000;660e8400-e29b-41d4-a716-446655440000;Basic Tee;BrandX;M;Cotton;19.99;USD;Y
+770e8400-e29b-41d4-a716-446655440001;660e8400-e29b-41d4-a716-446655440001;Executive Suit;BrandY;L;Wool;299.99;USD;N
+770e8400-e29b-41d4-a716-446655440002;660e8400-e29b-41d4-a716-446655440002;Runner Tracksuit;BrandZ;S;Polyester;79.99;USD;Y
